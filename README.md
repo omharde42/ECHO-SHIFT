@@ -4,7 +4,7 @@
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Open Source](https://img.shields.io/badge/Open%20Source-Yes-success)](https://github.com/omharde42)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Typescript](https://img.shields.io/badge/Typescript-yellow)](https://developer.mozilla.org/en-US/docs/Web/Typescript)
 [![Three.js](https://img.shields.io/badge/3D-Three.js-black)](https://threejs.org/)
 
 **ECHO SHIFT** is an open-source 3D puzzle-platformer built around a unique concept: a world that continuously changes its physical rules.
@@ -63,7 +63,7 @@ Controls may change as development progresses.
 
 ## 🛠️ Technology Stack
 
-- JavaScript
+- Typescript
 - Three.js
 - HTML5
 - CSS3
